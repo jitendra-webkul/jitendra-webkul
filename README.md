@@ -4,7 +4,7 @@
 
 I am a dedicated Father, Husband, Son, and passionate Developer.
 
-- 🌱 **Current Project:** Actively developing [Krayin CRM][crm_link], [Bagisto][bagisto_link], [Aureuserp][aureuserp_link], and blockchain projects like [FTNFT][ftnft_link] and [FTNFT Armenia][ftnft_am_link].
+- 🌱 **Current Project:** Actively developing [Krayin CRM][crm_link], [Bagisto][bagisto_link], [Aureuserp][aureuserp_link].
 - 🥅 **Goals:** Increase contributions to open-source projects and expand my knowledge of emerging technologies, particularly in Web3 and blockchain.
 - 👨‍💻 **Professional Experience:** Over 11 years of experience in software development, specializing in web, blockchain, and application development. Implemented various token standards including ERC-20, ERC-721 (NFTs), and ERC-1155 (Multi-token) smart contracts.
 - 📚 **Learning:** Continuously improving my skills in Laravel, Vue.js, ReactJS, NextJS, Node.js, Express.js, Solidity, Web3.js, Ethers.js, Tailwind CSS, and modern web development practices.
